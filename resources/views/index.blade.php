@@ -101,7 +101,7 @@
         border-radius: 12px;
         font-weight: bold;
         }
-        
+
     </style>
 </head>
 
@@ -109,12 +109,25 @@
 
 <div class="container main-container">
 
-    <!-- Judul halaman -->
-    <div class="text-center mb-4">
+    <!-- Judul halaman dan tombol logout -->
+    <div class="position-relative text-center mb-4">
+
         <h2 class="fw-bold">To Do List</h2>
+
         <p class="text-muted">
             Kelola dan pantau semua tugasmu dengan mudah.
         </p>
+
+        <form action="/logout" method="POST"
+            class="position-absolute top-0 end-0">
+            @csrf
+
+            <button type="submit"
+                    class="btn btn-outline-danger fw-bold">
+                Logout
+            </button>
+        </form>
+
     </div>
 
     <!-- Notifikasi sukses -->
